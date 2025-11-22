@@ -1,0 +1,15 @@
+.checked { 
+            color: orange; 
+        }
+       .carousel-inner img {
+            height: 220px;         
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+ 
+        .main-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;    
+        } 
+       

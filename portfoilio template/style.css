@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: beige;
+}
+
+header {
+    display: flex;
+    background-color: #b1b7b1;
+    justify-content: space-between;
+    height: 70px;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 25px;
+    margin: 15px;
+
+}
+
+nav a {
+    text-decoration: none;
+    padding-right: 10px;
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    height: 400px;
+    align-items: center;
+}
+
+.hero img {
+    margin: 10px;
+    border-radius: 50%;
+}
+
+.hero .about-me {
+    width: 50%;
+
+}
+
+.hero .about-me a {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+}
+
+.education {
+    background-color: rgb(230, 224, 195);
+    border-radius: 30px;
+    padding: 20px;
+    box-shadow: inset;
+}
+
+.education h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.education ol {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.education ol li {
+    list-style-type: none;
+    background-color: #b1b7b1;
+    text-align: center;
+    border-radius: 20px;
+    padding: 10px 0px;
+}
+
+.education ol li:nth-child(even) {
+    background-color: white;
+}
+
+.education ol li b {
+    display: block;
+}
+
+@media (max-width:1024px) {
+    .education ol {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+}
+
+@media (max-width:768px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    header {
+        flex-direction: column;
+        height: auto;
+        align-items: start;
+    }
+
+    .hero .about-me {
+        width: auto;
+        margin: 0px 30px 10px 50px;
+    }
+
+    .education ol {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    nav a {
+        display: block;
+        color: black;
+        padding: 8px 16px;
+        text-decoration: none;
+    }
+}
